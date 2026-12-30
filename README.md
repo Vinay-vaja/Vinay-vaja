@@ -140,7 +140,7 @@ const vinay = {
 
 <table width="100%">
 <tr>
-## 🚀 Featured Projects
+ 🚀 Featured Projects
 
 <table>
 <tr>
