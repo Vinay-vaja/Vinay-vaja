@@ -133,41 +133,46 @@ const vinay = {
 
 <div align="center">
 
-## 🚀 Featured Projects
+
+
 
 </div>
 
 <table width="100%">
 <tr>
+## 🚀 Featured Projects
+
+<table>
+<tr>
 <td width="50%" valign="top" align="center">
 
-### 🏥 MediBook — Cura
+### 🎬 ShowPilot
 
-**AI-Augmented Healthcare SaaS Platform**
+**AI-Powered Movie Booking & Workflow Automation**
 
-Healthcare management platform with intelligent appointment scheduling, queue optimization, emergency triage, and AI-powered appointment suggestions. Built real-time cross-role communication with secure authentication and role-based access control.
+An agentic AI platform enabling end-to-end movie ticket booking through conversational and voice-based interactions. Built automated multi-step workflows for movie discovery, showtime selection, seat booking, and payment processing using LangGraph and LLMs.
 
-`React` `Node.js` `Express` `MongoDB` `Socket.IO` `JWT` `LLM APIs` `Cloudinary`
+`Python` `FastAPI` `LangGraph` `Gemini` `Groq` `Voice AI` `LiveKit` `Payment Integration`
 
 <br>
 
-[![LIVE SITE](https://img.shields.io/badge/🌐_LIVE_SITE-Visit_App-2ea44f?style=for-the-badge)](https://appointment-system-ochre.vercel.app/)
+[![LIVE SITE](https://img.shields.io/badge/🌐_LIVE_SITE-Visit_App-2ea44f?style=for-the-badge)](https://showpilot-booking.vercel.app/)
 
 </td>
 
 <td width="50%" valign="top" align="center">
 
-### 📱 Curio EdTech Platform 
+### 🎓 CurioJr
 
-**Interactive AI-Powered EdTech Platform** *(Live Project / Live product)*
+**Agentic AI-Powered Learning Platform** *(Live Product)*
 
-It is learning platform for 11th–12th grade students, combining interactive 3D science models, AI-driven learning workflows, and backend services to create an engaging digital learning experience.
+A bilingual, multi-subject learning platform featuring AI tutoring agents, curriculum-based RAG, interactive 3D models, simulations, automated quizzes, and student performance analytics. Built backend infrastructure from scratch with Redis caching and AWS deployment.
 
-`React` `Node.js` `MongoDB` `REST APIs` `3D Models` `RAG Based pipeline` `Voice AI` `AWS and Docker`
+`Node.js` `Express.js` `MongoDB` `Redis` `LLMs` `RAG` `Voice AI` `AWS EC2` `CDN`
 
 <br>
 
-[![LIVE SITE](https://img.shields.io/badge/🌐_LIVE_SITE-Visit_App-2ea44f?style=for-the-badge)](https://www.curioteach.com)
+[![LIVE SITE](https://img.shields.io/badge/🌐_LIVE_SITE-Visit_App-2ea44f?style=for-the-badge)](https://www.curiojunior.com/)
 
 </td>
 </tr>
@@ -179,9 +184,9 @@ It is learning platform for 11th–12th grade students, combining interactive 3D
 
 **AI-Powered HR & Payroll Automation Platform**
 
-Full-stack HR and payroll platform supporting 280+ employees across attendance, leave, payroll, payslips, and notifications. Designed 19+ interconnected database models and deployed the production system using AWS infrastructure.
+Full-stack HR and payroll platform supporting 280+ employees across attendance, leave management, payroll, payslips, and notifications. Designed 19+ interconnected database models and REST APIs, with production deployment on AWS infrastructure.
 
-`React` `Node.js` `Express.js` `PostgreSQL` `Prisma` `AWS` `Nginx`
+`React` `Node.js` `Express.js` `PostgreSQL` `Prisma` `AWS EC2` `RDS` `Nginx` `PM2`
 
 <br>
 
@@ -191,11 +196,45 @@ Full-stack HR and payroll platform supporting 280+ employees across attendance, 
 
 <td width="50%" valign="top" align="center">
 
-### 💼 VIBE
+### 🏥 MediBook — Cura
 
-**Student Internship & Career Platform**
+**AI-Augmented Healthcare SaaS Platform**
 
-A centralized internship platform built for college students to discover verified internship opportunities, career resources, and industry updates in one place. Instead of searching across multiple websites, students can explore internships, apply directly, and stay informed — bridging the gap between students and employers by making internships more accessible, transparent, and student-friendly.
+Healthcare management platform featuring intelligent appointment scheduling, algorithmic queue optimization, emergency triage, and AI-powered appointment suggestions. Built real-time cross-role communication with secure authentication and role-based access control.
+
+`React` `Node.js` `Express.js` `MongoDB` `Socket.IO` `JWT` `LLM APIs` `Cloudinary`
+
+<br>
+
+[![LIVE SITE](https://img.shields.io/badge/🌐_LIVE_SITE-Visit_App-2ea44f?style=for-the-badge)](https://appointment-system-ochre.vercel.app/)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top" align="center">
+
+### 📱 Curio EdTech Platform
+
+**Interactive AI-Powered EdTech Platform** *(Live Product)*
+
+An interactive learning platform for 11th–12th grade students, combining immersive 3D science models, AI-driven learning workflows, RAG-based assistance, and voice AI. Developed backend services and interactive learning experiences for a production EdTech ecosystem.
+
+`React` `React Native` `Node.js` `MongoDB` `REST APIs` `3D Models` `RAG` `Voice AI` `AWS` `Docker`
+
+<br>
+
+[![LIVE SITE](https://img.shields.io/badge/🌐_LIVE_SITE-Visit_App-2ea44f?style=for-the-badge)](https://www.curioteach.com/)
+
+</td>
+
+<td width="50%" valign="top" align="center">
+
+### 🎯 VIBE
+
+**Student Internship & Career Discovery Platform**
+
+A centralized career platform helping college students discover verified internship opportunities, explore career resources, apply directly, and stay updated with industry opportunities. Designed to bridge the gap between students and employers through a unified, student-friendly experience.
 
 <br>
 
